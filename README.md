@@ -1,9 +1,9 @@
-### Hi there, I'm Parsa - Software Developer
+### Hi, I'm Parsa, Senior Application Developer
 
-- 🌱 I’m currently learning everything. :joy:
+- 💼 I build enterprise banking applications on Pega
 - 👯 I’m looking to collaborate with other programmers.
-- 💬 Ask me about Anything that I can help you with
-- ⚡ Fun fact: I eat kitkat at least once a day.
+- 🌱 Currently building my skills in AI for business applications
+- 🍫 Fun fact: I eat a KitKat at least once a day
 - 📫 How to reach me: http://www.linkedin.com/in/parsa-jalilifar-510b8b194
 
 <!--- 
